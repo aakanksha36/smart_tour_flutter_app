@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "225253431860",
+    "project_id": "smarttour-dd6f9",
+    "storage_bucket": "smarttour-dd6f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225253431860:android:0038eb26ad2dc91dfd8861",
+        "android_client_info": {
+          "package_name": "com.example.smart_tour_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "225253431860-p74mrc39rqh7ffbpvmh90anlpn2lsbho.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smart_tour_flutter",
+            "certificate_hash": "2548960ede456288993446cc21186dd8b96bffa9"
+          }
+        },
+        {
+          "client_id": "225253431860-c1t2dme5rf23m0ipapnqg68cghiicbba.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU3vbavImxfHis9OgnRxMNZzUvvHQOwvI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "225253431860-c1t2dme5rf23m0ipapnqg68cghiicbba.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
